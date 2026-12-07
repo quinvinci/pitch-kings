@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pitch Kings — offline soccer</title>
+<style>
+  html,body{margin:0;height:100%;background:#0a1a0a;color:#e8ffe8;font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  h1{margin:6px 0 2px;font-size:22px;letter-spacing:1px}
+  #wrap{position:relative;border:3px solid #3a7d3a;border-radius:6px;box-shadow:0 0 30px #1f5f2f}
+  canvas{display:block;background:#2e8b3e}
+  #hud{width:100%;max-width:760px;display:flex;justify-content:space-between;align-items:center;padding:6px 8px;box-sizing:border-box;font-weight:700}
+  .score{font-size:20px;background:#0f2a12;padding:2px 12px;border-radius:12px;border:1px solid #3a7d3a}
+  #clock{font-size:18px}
+  #msg{position:absolute;left:0;right:0;top:44%;text-align:center;font-size:26px;font-weight:800;color:#fff;text-shadow:0 2px 6px #000;pointer-events:none}
+  .btn{margin-top:8px;padding:8px 20px;font-size:16px;background:#2a6b3a;color:#fff;border:none;border-radius:20px;cursor:pointer}
+  .btn:hover{background:#3a8b4a}
+  small{color:#9fd09f;margin-top:6px;font-size:12px}
+</style>
+</head>
+<body>
+<h1>⚽ PITCH KINGS</h1>
+<div id="wrap">
+  <canvas id="c" width="760" height="520"></canvas>
+  <div id="msg">P1: WASD · P2: Arrows</div>
+</div>
+<div id="hud">
+  <span id="p1n" class="score">RED 0</span>
+  <span id="clock">90:00</span>
+  <span id="p2n" class="score">0 BLUE</span>
+</div>
+<button class="btn" id="kick">Kick off</button>
+<button class="btn" id="mode">Mode: 2 players</button>
+<br><small>Plays fully offline · P1 WASD, P2 Arrows, or let Blue be AI</small>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
